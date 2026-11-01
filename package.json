@@ -4,9 +4,9 @@
   "description": "Site web de l'Eglise des Assemblees de Dieu AD Hedomey avec backend Node.js.",
   "main": "backend/server.js",
   "scripts": {
-    "build": "node netlify/prepare-public.js",
-    "start": "node backend/server.js",
-    "dev": "node --watch backend/server.js",
+    "build": "node init && node netlify/prepare-public.js",
+    "start": "node init && node backend/server.js",
+    "dev": "node init && node --watch backend/server.js",
     "check": "node --check backend/server.js",
     "check:functions": "node --check netlify/functions/api.js && node --check netlify/functions/media.js && node --check netlify/functions/admin.js",
     "hash-password": "node backend/server.js --hash-password",

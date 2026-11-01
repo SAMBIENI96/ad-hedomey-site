@@ -1,7 +1,6 @@
 node_modules/
 dist/
 .netlify/
-.env
 backend/data/*.json
 uploads/audio/*
 uploads/images/*
@@ -12,3 +11,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
